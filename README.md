@@ -5,7 +5,7 @@ Proyecto académico — **Fundación Escuela Tecnológica de Neiva**.
 
 ---
 
-## 📁 Estructura del repositorio
+## Estructura del repositorio
 
 ```
 SISTEMAS_EXPERTOS/
@@ -15,7 +15,7 @@ SISTEMAS_EXPERTOS/
 
 ---
 
-## 🧰 Stack tecnológico
+## Stack tecnológico
 
 | Capa        | Tecnología                                  |
 |-------------|---------------------------------------------|
@@ -27,7 +27,7 @@ SISTEMAS_EXPERTOS/
 
 ---
 
-## 🚀 Cómo levantar el proyecto
+## Cómo levantar el proyecto
 
 ### Backend
 
@@ -48,7 +48,7 @@ Pendiente — lo desarrolla el equipo de frontend en `autoexpert-frontend/`.
 
 ---
 
-## 🌱 Flujo de ramas (Git Flow)
+## Flujo de ramas (Git Flow)
 
 | Rama          | Propósito                                                   |
 |---------------|-------------------------------------------------------------|
@@ -70,14 +70,17 @@ git push -u origin feature/mi-funcionalidad
 
 ---
 
-## 👥 Equipo
+## Equipo
 
-- Juan David Claros Cachaya — Backend
-- (compañeros del equipo de frontend)
+- Juan David Claros Cachaya
+- Yeison Fabián Cabrera Ortiz
+- Michell Andrea Fierro Orozco
+- Carlos Eduardo Rubio Almonacid
+- Alvaro Ramirez Quintero
 
 ---
 
-## 📄 Documentación adicional
+## Documentación adicional
 
 - [API para frontend](autoexpert-backend/API_FRONTEND.md) — endpoints, ejemplos y snippets Angular
 - [README del backend](autoexpert-backend/README.md) — guía técnica del módulo Spring Boot
