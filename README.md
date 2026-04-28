@@ -72,8 +72,11 @@ git push -u origin feature/mi-funcionalidad
 
 ## 👥 Equipo
 
-- Juan David Claros Cachaya — Backend
-- (compañeros del equipo de frontend)
+- Juan David Claros Cachaya
+- Yeison Fabián Cabrera Ortiz
+- Michell Andrea Fierro Orozco
+- Carlos Eduardo Rubio Almonacid
+- Alvaro Ramirez Quintero
 
 ---
 
