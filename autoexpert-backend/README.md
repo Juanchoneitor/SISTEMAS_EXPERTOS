@@ -113,3 +113,11 @@ autoexpert-backend/
      +- application.yml
      +- db/migration/    (Flyway: V1 schema, V2 seed)
 ```
+
+## Equipo
+
+- Juan David Claros Cachaya
+- Yeison Fabián Cabrera Ortiz
+- Michell Andrea Fierro Orozco
+- Carlos Eduardo Rubio Almonacid
+- Alvaro Ramirez Quintero
